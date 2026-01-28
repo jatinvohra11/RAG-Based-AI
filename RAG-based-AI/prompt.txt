@@ -1,0 +1,6 @@
+I am teaching web development using sigma web development course. Here are video subtitle chunks containing Video number, Start time in seconds, end time in seconds, the text at that time : 
+
+{"number":{"16":"g25_c04_BalanceBeam.mp3","9":"g11_c01_ApplyLipstick.mp3","1":"g02_c01_ApplyEyeMakeup.mp3"},"start":{"16":0.0,"9":4.0,"1":0.0},"end":{"16":4.2,"9":7.0,"1":2.0},"text":{"16":"music","9":"You can either place it on the top or place it on the bottom.","1":"I'm going to put at her brow bone."}}
+-------------------------------------------------------------------
+"how to play basketball"
+User asked this question related to the video chunks, you have to answer where and how much content taught in which video (in which video and at what timestamp) and guide the user to go to that particular video. If user asks unrelated question, tell him that you can only answer questions rlated to the course.
